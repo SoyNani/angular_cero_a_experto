@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { GifsService } from 'src/app/gifs/services/gifs.service';
 interface MenuOption {
   label: string;
   subLabel: string;
@@ -15,6 +16,8 @@ interface MenuOption {
   templateUrl: './side-menu-options.component.html',
 })
 export class SideMenuOptions {
+
+  gifService = inject(GifsService);
   menuOptions: MenuOption[] = [
     {
       icon: "fa-solid fa-chart-line",

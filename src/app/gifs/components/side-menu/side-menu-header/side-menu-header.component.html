@@ -1,16 +1,17 @@
-<div id="logo" class="my-4 px-6">
-    <h1 class="text-lg md:text-2xl font-bold text-white">{{envs.companyName}} <span class="text-blue-500">{{envs.companyName2}} </span>.</h1>
-    <p class="text-slate-500 text-sm">{{envs.companySlogan}} </p>
+<div id="logo" class="my-4 sm:my-6 px-4 sm:px-6 pb-3 sm:pb-4 border-b border-gray-800">
+    <h1 class="text-xl sm:text-2xl font-bold text-white tracking-tight">{{envs.companyName}} <span class="text-blue-500">{{envs.companyName2}}</span></h1>
+    <p class="text-slate-400 text-xs sm:text-sm mt-1">{{envs.companySlogan}}</p>
 </div>
-<div id="profile" class="px-6 py-10">
-    <p class="text-slate-500">Bienvenido</p>
-    <a href="#" class="inline-flex space-x-2 items-center">
-        <span>
-            <img class="rounded-full w-8 h-8"
-                src="https://images.unsplash.com/photo-1542909168-82c3e7fdca5c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=128&q=80"
-                alt="">
+<div id="profile" class="px-4 sm:px-6 py-4 sm:py-6">
+    <p class="text-slate-400 text-xs mb-2">Bienvenido</p>
+    <a href="#" class="inline-flex space-x-2 sm:space-x-3 items-center group">
+        <span class="relative flex-shrink-0">
+            <img class="rounded-full w-9 h-9 sm:w-10 sm:h-10 ring-2 ring-blue-500/50 group-hover:ring-blue-500 transition-all"
+                src="https://connection-with-nature.s3.us-east-1.amazonaws.com/soy-nani.jpg"
+                alt="Profile">
+            <span class="absolute bottom-0 right-0 w-2.5 h-2.5 sm:w-3 sm:h-3 bg-green-500 rounded-full border-2 border-gray-900"></span>
         </span>
-        <span class="text-sm md:text-base font-bold">
+        <span class="text-sm sm:text-base font-bold text-white group-hover:text-blue-400 transition-colors truncate">
             Soy Nani
         </span>
     </a>

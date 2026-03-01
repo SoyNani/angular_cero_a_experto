@@ -1,5 +1,6 @@
-<div>
-  <img class="h-auto max-w-full rounded-lg" 
+<div class="relative w-full aspect-square overflow-hidden rounded-lg sm:rounded-xl shadow-md sm:shadow-lg hover:shadow-xl sm:hover:shadow-2xl transition-all duration-300 group">
+  <img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 sm:group-hover:scale-110 transition-transform duration-300" 
   [src]="imageUrl()"
-  alt="">
+  alt="GIF">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
 </div>

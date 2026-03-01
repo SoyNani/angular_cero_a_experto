@@ -1,6 +1,10 @@
-<div id="menu" class="bg-gray-900 min-h-screen z-10 text-slate-300 w-[220px] fixed left-0 h-screen overflow-y-scroll">
+<div id="menu" class="bg-gradient-to-b from-gray-900 via-gray-900 to-gray-950 min-h-screen z-10 text-slate-300 w-[280px] sm:w-[280px] fixed left-0 h-screen overflow-hidden shadow-2xl border-r border-gray-800 flex flex-col">
   <!-- gifts-side-menu-header -->
   <gifs-side-menu-header />
   <!-- gifts-side-menu-options -->
-  <gifs-side-menu-options />
+  <div class="flex-1 overflow-y-auto scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-transparent scroll-shadow-top relative">
+    <gifs-side-menu-options />
+  </div>
+  <!-- Bottom shadow -->
+  <div class="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-950 to-transparent"></div>
 </div>
