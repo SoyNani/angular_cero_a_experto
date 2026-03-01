@@ -1,5 +1,30 @@
 # AngularCeroAExperto
 
+**GifsApp** - Los mejores gifs del mundo 🎬
+
+Una aplicación web moderna para buscar y explorar GIFs usando la API de Giphy, construida con Angular 21.
+
+## 🚀 Demo en Producción
+
+**Ver proyecto desplegado:** [https://angular-cero-a-experto.vercel.app](https://angular-cero-a-experto.vercel.app)
+
+## 📋 Características
+
+- ✨ Búsqueda de GIFs en tiempo real
+- 🔥 Trending GIFs del momento
+- 📜 Historial de búsquedas
+- 🎨 Interfaz moderna y responsiva
+- ⚡ Navegación con Angular Router
+- 🌙 Diseño dark mode con Tailwind CSS
+
+## 🛠️ Tecnologías
+
+- **Angular 21** - Framework principal
+- **TypeScript** - Lenguaje de programación
+- **Tailwind CSS** - Estilos y diseño
+- **Giphy API** - Fuente de GIFs
+- **Vercel** - Deployment y hosting
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.
 
 ## Development server
@@ -57,3 +82,29 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## 📦 Instalación Local
+
+1. Clona el repositorio:
+```bash
+git clone https://github.com/SoyNani/angular_cero_a_experto.git
+cd angular_cero_a_experto
+```
+
+2. Instala las dependencias:
+```bash
+npm install
+```
+
+3. Inicia el servidor de desarrollo:
+```bash
+npm start
+```
+
+## 📄 Licencia
+
+Este proyecto está bajo la licencia MIT.
+
+## 👨‍💻 Autor
+
+**Soy Nani** - [GitHub](https://github.com/SoyNani)
